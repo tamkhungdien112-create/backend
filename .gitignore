@@ -1,0 +1,4 @@
+# Không upload thư mục node_modules lên GitHub (quá nặng) nên phải tạo file gitinore để k up folder node module
+node_modules
+#Không upload file env lên github
+.env
